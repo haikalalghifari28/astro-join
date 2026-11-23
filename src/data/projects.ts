@@ -151,6 +151,12 @@ import towerPertamina4 from "../images/proyek/tower-pertamina/4.webp";
 import towerPertamina5 from "../images/proyek/tower-pertamina/5.webp";
 import towerPertamina6 from "../images/proyek/tower-pertamina/6.webp";
 import towerPertamina7 from "../images/proyek/tower-pertamina/7.webp";
+import hotelSurabaya1 from "../images/proyek/hotel-surabaya/1.jpeg";
+import hotelSurabaya2 from "../images/proyek/hotel-surabaya/2.jpeg";
+import hotelSurabaya3 from "../images/proyek/hotel-surabaya/3.jpeg";
+import hotelSurabaya4 from "../images/proyek/hotel-surabaya/4.jpeg";
+import hotelSurabaya5 from "../images/proyek/hotel-surabaya/5.jpeg";
+import hotelSurabaya6 from "../images/proyek/hotel-surabaya/6.webp";
 
 export const projects = [
   {
@@ -456,14 +462,14 @@ export const projects = [
   },
   {
     id: 18,
-    slug: "assesment-testing-dan-analisis-struktur-pabrik-sukabumi",
+    slug: "assessment-testing-dan-analisis-struktur-pabrik-sukabumi",
     title:
-      "Asessment Testing dan Analisis Struktur Pelat Lantai Pabrik di Sukabumi, Jawa barat",
+      "Assessment Testing dan Analisis Struktur Pelat Lantai Pabrik di Sukabumi, Jawa barat",
     description:
-      "Asessment Testing dan Analisis Struktur pada salah satu pabrik di sukabumi dengan melakukan pemeriksaan teknis untuk menilai kekuatan, kondisi, dan kelayakan pelat lantai beton dari risiko kerusakan atau lendutan berlebih",
+      "Assessment Testing dan Analisis Struktur pada salah satu pabrik di sukabumi dengan melakukan pemeriksaan teknis untuk menilai kekuatan, kondisi, dan kelayakan pelat lantai beton dari risiko kerusakan atau lendutan berlebih",
     location: "Sukabumi",
     year: 2026,
-    category: "Audit Struktur",
+    category: "Assessment Testing",
     cover: pabrikSukabumi1,
     gallery: [
       pabrikSukabumi1,
@@ -475,14 +481,14 @@ export const projects = [
   },
   {
     id: 19,
-    slug: "assesment-testing-dan-analisis-struktur-6-tower-pertamina-surabaya",
+    slug: "assessment-testing-dan-analisis-struktur-6-tower-pertamina-surabaya",
     title:
-      "Asessment Testing dan Analisis 6 Tower Pertamina di Surabaya, Jawa Timur",
+      "Assessment Testing dan Analisis 6 Tower Pertamina di Surabaya, Jawa Timur",
     description:
-      "Asessment Testing dan Analisis Struktur pada salah satu tower pertamina di surabaya dengan melakukan pemeriksaan teknis untuk menilai kekuatan, kondisi, dan kelayakan struktur tower.",
+      "Assessment Testing dan Analisis Struktur pada salah satu tower pertamina di surabaya dengan melakukan pemeriksaan teknis untuk menilai kekuatan, kondisi, dan kelayakan struktur tower.",
     location: "Surabaya",
     year: 2026,
-    category: "Audit Struktur",
+    category: "Assessment Testing",
     cover: towerPertamina1,
     gallery: [
       towerPertamina1,
@@ -492,6 +498,26 @@ export const projects = [
       towerPertamina5,
       towerPertamina6,
       towerPertamina7,
+    ],
+  },
+  {
+    id: 20,
+    slug: "assessment-testing-hotel-surabaya",
+    title:
+      "Assessment Testing dan Analisis Struktur Hotel di Surabaya, Jawa Timur",
+    description:
+      "Assessment Testing dan Analisis Struktur hotel di surabaya dengan menggunakan pengujian Half-cell potential test (uji potensial setengah sel) yaitu pengujian tidak merusak (non-destructive test/NDT) untuk mengetahui nilai kadar korosi tulangan terhadap beton.",
+    location: "Surabaya",
+    year: 2026,
+    category: "Assessment Testing",
+    cover: hotelSurabaya1,
+    gallery: [
+      hotelSurabaya1,
+      hotelSurabaya2,
+      hotelSurabaya3,
+      hotelSurabaya4,
+      hotelSurabaya5,
+      hotelSurabaya6,
     ],
   },
 ];
