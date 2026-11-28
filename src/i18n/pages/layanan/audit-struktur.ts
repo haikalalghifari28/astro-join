@@ -8,15 +8,15 @@ export const auditStruktur = {
     hero: {
       title: "Jasa Audit & Hitung Struktur <br />Bangunan Profesional",
       subtitle:
-        "Pastikan keamanan gedung dan hindari pembengkakan biaya perbaikan dengan evaluasi dan perhitungan daya dukung struktur yang akurat dan independen.",
+        "Pastikan keamanan gedung Anda dan hindari pembengkakan biaya perbaikan melalui pengujian berbasis lapangan dan perhitungan struktur oleh insinyur profesional.",
     },
     intro: {
       eyebrow: "Audit Struktur",
       heading: "Apa Itu Audit Struktur Bangunan?",
       paragraph1:
-        "Join Teknologi menyediakan jasa audit struktur bangunan profesional untuk memastikan keamanan dan kelayakan fungsi gedung Anda. Audit struktur merupakan proses pemeriksaan menyeluruh terhadap kondisi bangunan untuk mengetahui tingkat keamanan, kelayakan fungsi, serta kemampuan struktur dalam menahan beban sesuai standar yang berlaku.",
+        "Audit struktur merupakan proses pemeriksaan menyeluruh terhadap kondisi bangunan untuk mengetahui tingkat keamanan, kelayakan fungsi, serta kemampuan struktur dalam menahan beban sesuai standar yang berlaku. Join Teknologi menyediakan jasa audit struktur bangunan profesional untuk memastikan keamanan dan kelayakan fungsi gedung Anda.",
       paragraph2:
-        "Melalui proses evaluasi teknis yang sistematis, tim engineer kami dapat mengidentifikasi kerusakan, penurunan mutu material, serta memberikan rekomendasi perbaikan atau perkuatan yang diperlukan.",
+        "Melalui proses evaluasi teknis yang sistematis, tim insinyur kami dapat mengidentifikasi kerusakan, penurunan mutu material, serta memberikan rekomendasi perbaikan atau perkuatan yang diperlukan.",
     },
     whyImportant: {
       eyebrow: "Mengapa Perlu Melakukan Audit Struktur?",
@@ -62,7 +62,7 @@ export const auditStruktur = {
           number: "02",
           title: "Pengujian Material",
           description:
-            "Pengujian Non-Destructive Test (NDT) seperti Hammer Test, UPV, dan Core Drill untuk memperoleh data kuat tekan beton aktual.",
+            "Pengujian Non-Destructive Test (NDT) seperti Hammer Test dan UPV, dilengkapi Core Drill pada titik-titik terbatas untuk memvalidasi kuat tekan beton aktual melalui uji laboratorium.",
         },
         {
           number: "03",
@@ -198,7 +198,7 @@ export const auditStruktur = {
       eyebrow: "Wilayah Layanan",
       heading: "Melayani Audit Struktur di Berbagai Kota di Indonesia",
       paragraph:
-        "Tim kami telah menangani proyek audit struktur bangunan pada wilayah besar di Jawa Barat, Jawa Tengah, Jawa Timur, Sumatra Selatan, Banten, Jakarta. Baik untuk gedung perkantoran, sekolah, rumah sakit, jembatan, maupun dermaga, kami siap membantu di berbagai wilayah di Indonesia.",
+        "Tim kami telah menangani proyek audit struktur bangunan pada wilayah-wilayah besar di Indonesia. Baik untuk gedung perkantoran, sekolah, rumah sakit, jembatan, dermaga, hotel, pabrik, maupun bangunan lainnya. Kami siap membantu di berbagai wilayah di Indonesia.",
       cities: [
         "Jakarta",
         "Tangerang",
@@ -274,7 +274,7 @@ export const auditStruktur = {
         {
           question: "Apakah pengujian akan mengganggu operasional gedung?",
           answer:
-            "Sama sekali tidak. Seluruh metode pengujian kami bersifat non-invasif, tidak bising, dan bersih. Kami dapat berkoordinasi untuk melakukan pekerjaan di luar jam operasional atau pada waktu yang paling tidak mengganggu untuk memastikan kelancaran aktivitas di dalam gedung Anda.",
+            "Sebagian besar pengujian kami (Hammer Test, UPV, GPR, Covermeter, thermal imaging) bersifat non-destruktif dan tidak menghentikan aktivitas gedung. Bila diperlukan validasi kuat tekan, kami mengambil sampel core drill pada titik terbatas. Pekerjaan ini menimbulkan suara dan sedikit limbah air, sehingga kami jadwalkan di luar jam operasional atau di area yang paling tidak mengganggu, lalu lubang sampel ditutup kembali. Kami berkoordinasi dengan pengelola gedung agar operasional tetap berjalan.",
         },
         {
           question: "Berapa kisaran biaya jasa audit struktur bangunan?",
@@ -300,13 +300,13 @@ export const auditStruktur = {
       title:
         "Professional Building Structure <br />Audit & Calculation Services",
       subtitle:
-        "Ensure your building's safety and avoid repair cost overruns with accurate and independent structural load-bearing evaluation and calculation.",
+        "Ensure the safety of your building and avoid ballooning repair costs through field-based testing and structural calculations performed by professional engineers.",
     },
     intro: {
       eyebrow: "Structural Audit",
       heading: "What Is a Building Structural Audit?",
       paragraph1:
-        "Join Teknologi provides professional building structural audit services to ensure your building's safety and functional feasibility. A structural audit is a comprehensive inspection process of a building's condition to determine its safety level, functional feasibility, and the structure's ability to withstand loads according to applicable standards.",
+        "A structural audit is a comprehensive inspection process of a building's condition to determine its safety level, functional feasibility, and the structure's ability to withstand loads according to applicable standards. Join Teknologi provides professional building structural audit services to ensure your building's safety and functional feasibility. ",
       paragraph2:
         "Through a systematic technical evaluation process, our engineering team can identify damage, material quality degradation, and provide the necessary repair or reinforcement recommendations.",
     },
@@ -355,7 +355,7 @@ export const auditStruktur = {
           number: "02",
           title: "Material Testing",
           description:
-            "Non-Destructive Testing (NDT) such as Hammer Test, UPV, and Core Drill to obtain actual concrete compressive strength data.",
+            "Non-Destructive Testing (NDT) methods, such as the Hammer Test and UPV, are supplemented by core drilling at select locations to validate the actual compressive strength of the concrete through laboratory testing.",
         },
         {
           number: "03",
@@ -487,7 +487,7 @@ export const auditStruktur = {
       eyebrow: "Service Area",
       heading: "Serving Structural Audits Across Indonesia",
       paragraph:
-        "Our team has handled structural audit projects in Jawa Barat, Jawa Tengah, Jawa Timur, Sumatra Selatan, Banten, Jakarta. From office buildings, schools, and hospitals to bridges and jetties, we're ready to help across various regions in Indonesia.",
+        "Our team has handled structural audit projects for buildings across major regions in Indonesia—including office buildings, schools, hospitals, bridges, piers, hotels, factories, and various other structures. We are ready to provide our services throughout Indonesia.",
       cities: [
         "Jakarta",
         "Tangerang",
@@ -565,7 +565,7 @@ export const auditStruktur = {
         {
           question: "Will the testing disrupt building operations?",
           answer:
-            "Not at all. All our testing methods are non-invasive, quiet, and clean. We can coordinate to perform work outside operating hours or at the least disruptive time to ensure the smooth running of activities within your building.",
+            "Most of our testing methods (Hammer Test, UPV, GPR, Covermeter, and thermal imaging) are non-destructive and do not disrupt building activities. When compressive strength validation is required, we extract core samples from specific, limited locations. As this process generates some noise and a small amount of wastewater, we schedule the work outside of operational hours or in areas that cause minimal disturbance, and the resulting core holes are subsequently patched. We coordinate closely with building management to ensure that ongoing operations remain unaffected.",
         },
         {
           question: "What is the typical cost range for a structural audit?",
