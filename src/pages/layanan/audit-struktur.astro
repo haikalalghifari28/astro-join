@@ -15,8 +15,8 @@ import Etabs from "../../images/etabs.webp";
 import { Image } from "astro:assets";
 import Navbar from '../../components/Navbar.astro';
 import Footer from '../../components/Footer.astro';
-
-import { getLangFromUrl, usePageTranslations } from '../../i18n/utils';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { getLangFromUrl, getLocalizedPath, usePageTranslations } from '../../i18n/utils';
 import { auditStruktur } from '../../i18n/pages/layanan/audit-struktur';
 const lang = getLangFromUrl(Astro.url);
 const t = usePageTranslations(auditStruktur, lang);
@@ -366,7 +366,6 @@ const technologies = t.technologies.items.map((item, i) => ({ ...item, image: te
     <!-- PROYEK TERKAIT -->
     <section class="bg-slate-50 py-20 md:py-24">
         <div class="mx-auto max-w-7xl px-6">
-
             <header class="mx-auto max-w-3xl text-center">
                 <span class="text-sm md:text-base font-semibold uppercase tracking-[0.25em] text-orange-500">
                     {t.relatedProjects.eyebrow}
@@ -378,7 +377,6 @@ const technologies = t.technologies.items.map((item, i) => ({ ...item, image: te
                     {t.relatedProjects.subtitle}
                 </p>
             </header>
-
             <div class="mt-14 grid gap-6 md:grid-cols-3">
                 {
                     t.relatedProjects.items.map((project) => (
@@ -399,9 +397,105 @@ const technologies = t.technologies.items.map((item, i) => ({ ...item, image: te
                     ))
                 }
             </div>
+            <div class="mt-24 text-center" data-aos="fade-up" data-duration="1000">
+                <a 
+                    href={getRelativeLocaleUrl(lang, getLocalizedPath(lang, 'projects'))}
+                    class="inline-flex items-center gap-3 rounded-2xl bg-orange-500 text-sm md:text-lg px-4 py-2 md:px-5 md:py-2 font-semibold text-white transition hover:bg-orange-600"
+                >
+                    Lihat Semua Proyek
 
+                    <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 5l7 7-7 7"
+                    />
+                    </svg>
+                </a>
+            </div>
         </div>
     </section>
+
+    <!-- ARTIKEL TERKAIT -->
+    <section class="bg-white py-16 md:py-20">
+        <div class="mx-auto max-w-7xl px-6">
+            <header class="mx-auto max-w-3xl text-center">
+                <span class="text-sm md:text-base font-semibold uppercase tracking-[0.25em] text-orange-500">
+                    {t.eyebrow}
+                </span>
+                <h2 class="mt-4 text-2xl font-bold text-amber-950 md:text-3xl lg:text-4xl">
+                    {t.heading}
+                </h2>
+                <p class="mt-6 text-sm md:text-base lg:text-lg text-slate-600">
+                    {t.subtitle}
+                </p>
+            </header>
+        </div>
+    </section>
+    {
+        t.items.map((item, i) => (
+            <section class={`py-16 md:py-20 ${i % 2 === 0 ? "bg-slate-50" : "bg-white"}`}>
+                <div class="mx-auto max-w-7xl px-6">
+                    <article class={`grid gap-12 lg:grid-cols-2 lg:items-center ${i % 2 !== 0 ? "lg:[&>*:first-child]:order-2" : ""}`}>
+
+                        <div>
+                            <span class="text-sm md:text-base font-semibold uppercase tracking-[0.25em] text-orange-500">
+                                {item.eyebrow}
+                            </span>
+                            <h3 class="mt-4 text-xl font-bold text-amber-950 md:text-2xl lg:text-3xl">
+                                {item.title}
+                            </h3>
+                            <p class="mt-6 text-sm md:text-base lg:text-lg leading-relaxed text-slate-600">
+                                {item.before}<a href={item.href} class="font-semibold text-orange-600 underline underline-offset-4 hover:text-orange-700">{item.link}</a>{item.after}
+                            </p>
+
+                            <div class="mt-6 grid gap-4">
+                                {
+                                    item.points.map((point) => (
+                                        <div class="flex items-center gap-3">
+                                            <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-orange-100 text-orange-500 font-bold">✓</div>
+                                            <span class="text-sm md:text-base text-slate-700 font-medium">{point}</span>
+                                        </div>
+                                    ))
+                                }
+                            </div>
+
+                            <div class="mt-8 flex flex-wrap items-center gap-4">
+                                <a
+                                    href={item.href}
+                                    class="inline-flex items-center gap-3 rounded-2xl bg-orange-500 text-sm md:text-lg px-4 py-2 md:px-5 md:py-2 font-semibold text-white transition hover:bg-orange-600"
+                                >
+                                    {item.cta}
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                    </svg>
+                                </a>
+                                <span class="text-sm text-slate-500">{item.minutes} {t.readLabel}</span>
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <div class={`absolute -bottom-6 h-full w-full rounded-3xl ${i % 2 === 0 ? "-right-6 bg-orange-100" : "-left-6 bg-orange-50"}`}></div>
+                            <img
+                                src={item.image}
+                                alt={item.alt}
+                                loading="lazy"
+                                class="relative z-10 h-72 w-full rounded-3xl object-cover shadow-2xl md:h-96"
+                            />
+                        </div>
+
+                    </article>
+                </div>
+            </section>
+        ))
+    }
 
     <!-- FAQ STYLE -->
     <style>

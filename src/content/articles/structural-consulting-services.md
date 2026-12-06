@@ -1,8 +1,8 @@
 ---
 title: "Structural Consulting Services"
 description: "Professional structural consulting services for safe and solid building calculations. Serving concrete and steel structure design, building audits, structural evaluation, and construction analysis according to standards."
-category: "Structure"
-categorySlug: "structure"
+category: "Structural Audit"
+categorySlug: "structure-audit"
 coverImage: "/images/1.webp"
 coverAlt: "Structural Consulting Services"
 publishDate: "2026-08-12"

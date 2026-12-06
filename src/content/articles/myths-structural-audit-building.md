@@ -1,8 +1,8 @@
 ---
 title: "5 Myths About Structural Audits Still Believed by Many (No. 3 Causes the Most Wrong Decisions!)"
 description: "Think a new building doesn't need a structural audit, or that a structural audit is just a routine inspection? Debunk 5 common myths about structural audits that are still widely believed, yet wrong and risky."
-category: "Structural Testing"
-categorySlug: "structural-testing"
+category: "Structural Audit"
+categorySlug: "structural-audit"
 coverImage: "/images/myth.jpg"
 coverAlt: "5 Myths About Structural Audits Still Believed by Many (No. 3 Causes the Most Wrong Decisions!)"
 publishDate: "2026-10-03"

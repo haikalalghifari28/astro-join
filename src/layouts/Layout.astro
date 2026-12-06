@@ -90,10 +90,16 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.url.origin).toString();
 		<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-NPP6DW6J6Z"></script>
 		<script>
+			declare global {
+				interface Window {
+				dataLayer: unknown[];
+				}
+			}
 			window.dataLayer = window.dataLayer || [];
-			function gtag(){dataLayer.push(arguments);}
+			function gtag(...args: unknown[]) {
+				window.dataLayer.push(args);
+			}
 			gtag('js', new Date());
-
 			gtag('config', 'G-NPP6DW6J6Z');
 		</script>
 	</head>

@@ -1,8 +1,8 @@
 ---
 title: "How Much Does Structural Calculation Cost for Your Factory and Warehouse?"
 description: "Cost simulation for structural calculation services for existing factories and warehouses. Complete with SNI standards, software used, and a case study of cost savings up to Rp 780 million."
-category: "Structure"
-categorySlug: "structure"
+category: "Structural Audit"
+categorySlug: "structure-audit"
 coverImage: "/images/4.webp"
 coverAlt: "Structural Calculation Services for Factories and Warehouses"
 publishDate: "2026-08-1"

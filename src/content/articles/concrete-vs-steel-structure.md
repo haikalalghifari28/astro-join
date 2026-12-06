@@ -1,8 +1,8 @@
 ---
 title: "Concrete vs Steel Structure: Which Is Better Suited for Your Building?"
 description: "Concrete vs steel structure: compare speed, span, cost, fire resistance, corrosion, and seismic behavior. Find out which suits your warehouse, factory, shophouse, or building."
-category: "Structure"
-categorySlug: "structure"
+category: "Insight"
+categorySlug: "insight"
 coverImage: "/images/beton-vs-baja.webp"
 coverAlt: "Concrete vs Steel Structure: Which Is Better Suited for Your Building?"
 publishDate: "2026-11-15"

@@ -241,6 +241,76 @@ export const auditStruktur = {
         },
       ],
     },
+    eyebrow: "Artikel Terkait",
+    heading: "Panduan Seputar Audit Struktur",
+    subtitle:
+      "Ringkasan artikel dari tim ahli kami untuk membantu Anda mengambil keputusan yang tepat sebelum melakukan audit.",
+    readLabel: "menit baca",
+    items: [
+      {
+        eyebrow: "Biaya & Perhitungan",
+        title: "Berapa Biaya Hitung Struktur untuk Pabrik dan Gudang?",
+        before:
+          "Bangunan industri existing sering menerima tambahan beban mesin atau perubahan fungsi, sehingga strukturnya perlu dihitung ulang. Baca ",
+        link: "simulasi biaya jasa hitung struktur untuk pabrik dan gudang",
+        after:
+          " untuk memahami apa saja yang memengaruhi biaya dan dokumen yang akan Anda terima.",
+        points: [
+          "Standar SNI 1726, SNI 2847, dan SNI 1729",
+          "Software analisis ETABS, SAP2000, dan SAFE",
+          "Data dan dokumen yang perlu disiapkan",
+          "Hasil: laporan perhitungan, gambar struktur, dan pendukung PBG/SIMBG",
+          "Faktor penentu biaya dan tanda vendor yang perlu dihindari",
+        ],
+        image: "/images/4.webp",
+        alt: "Jasa hitung struktur untuk pabrik dan gudang",
+        href: "/artikel/biaya-jasa-hitung-struktur-pabrik-gudang/",
+        minutes: 6,
+        cta: "Baca Artikel Lengkap",
+      },
+      {
+        eyebrow: "Pabrik & Gudang",
+        title: "7 Hal yang Wajib Dicek Sebelum Pabrik atau Gudang Beroperasi",
+        before:
+          "Pabrik dan gudang menanggung beban terpusat, dinamis, dan berulang dari rak, forklift, mesin, hingga crane. Ringkasan 7 pengecekan intinya ada di bawah, dan penjelasan lengkapnya ada di ",
+        link: "panduan audit struktur pabrik dan gudang",
+        after: ".",
+        points: [
+          "Beban operasional dan beban desain",
+          "Fondasi dan lantai kerja",
+          "Kolom, balok, dan pelat beton",
+          "Rangka baja dan sambungan",
+          "Dokumen, gambar terbangun, dan legalitas",
+        ],
+        image: "/images/tower.webp",
+        alt: "Audit struktur pabrik dan gudang",
+        href: "/artikel/audit-struktur-pabrik-dan-gudang/",
+        minutes: 8,
+        cta: "Baca Artikel Lengkap",
+      },
+      {
+        eyebrow: "Tambah Lantai",
+        title:
+          "Mau Tambah Lantai? 5 Pengecekan Struktur yang Tidak Boleh Dilewatkan",
+        before:
+          "Setiap lantai tambahan membebani kolom, balok, dan fondasi, sekaligus mengubah respons bangunan terhadap gempa dan angin. Lima pengecekan intinya dijelaskan di ",
+        link: "artikel pengecekan struktur sebelum tambah lantai",
+        after:
+          ". Hasil audit tidak selalu berarti rencana batal, karena solusinya bisa berupa perkuatan atau penyesuaian rencana.",
+        points: [
+          "Fondasi dan daya dukung tanah",
+          "Kapasitas kolom, balok, dan pelat eksisting",
+          "Kondisi kesehatan struktur eksisting",
+          "Ketahanan gempa dan angin setelah bangunan bertambah tinggi",
+          "Dokumen, izin, dan kesesuaian tata ruang",
+        ],
+        image: "/images/tambah-lantai.webp",
+        alt: "Pengecekan struktur sebelum tambah lantai",
+        href: "/artikel/tambah-lantai-pengecekan-struktur/",
+        minutes: 8,
+        cta: "Baca Artikel Lengkap",
+      },
+    ],
     faq: {
       heading: "Pertanyaan Umum Seputar Audit Struktur",
       subtitle: "Pertanyaan yang sering diajukan oleh klien kami.",
@@ -530,6 +600,77 @@ export const auditStruktur = {
         },
       ],
     },
+    eyebrow: "Related Articles",
+    heading: "Guides to Structural Audits",
+    subtitle:
+      "Summaries of articles from our expert team to help you make the right decision before carrying out an audit.",
+    readLabel: "min read",
+    items: [
+      {
+        eyebrow: "Cost & Calculation",
+        title:
+          "How Much Does Structural Calculation Cost for Factories and Warehouses?",
+        before:
+          "Existing industrial buildings often take on added machine loads or a change of function, so the structure needs to be recalculated. Read our ",
+        link: "cost simulation for factory and warehouse structural calculation",
+        after:
+          " to understand what affects the cost and the documents you will receive.",
+        points: [
+          "SNI 1726, SNI 2847, and SNI 1729 standards",
+          "ETABS, SAP2000, and SAFE analysis software",
+          "Data and documents to prepare",
+          "Deliverables: calculation report, structural drawings, and PBG/SIMBG support documents",
+          "Cost factors and vendor red flags to avoid",
+        ],
+        image: "/images/4.webp",
+        alt: "Structural calculation services for factories and warehouses",
+        href: "/en/articles/structural-calculation-cost-factory-warehouse/",
+        minutes: 6,
+        cta: "Read the Full Article",
+      },
+      {
+        eyebrow: "Factories & Warehouses",
+        title:
+          "7 Things to Check Before a Factory or Warehouse Starts Operating",
+        before:
+          "Factories and warehouses carry concentrated, dynamic, and repeated loads from racking, forklifts, machinery, and cranes. The 7 core checks are summarized below, and the full explanation is in our ",
+        link: "structural audit guide for factories and warehouses",
+        after: ".",
+        points: [
+          "Operating loads and design loads",
+          "Foundation and working floor",
+          "Concrete columns, beams, and slabs",
+          "Steel frames and connections",
+          "Documents, as built drawings, and legality",
+        ],
+        image: "/images/tower.webp",
+        alt: "Structural audit for factories and warehouses",
+        href: "/en/articles/structural-audit-of-factories-and-warehouse/",
+        minutes: 8,
+        cta: "Read the Full Article",
+      },
+      {
+        eyebrow: "Adding a Floor",
+        title: "Adding a Floor? 5 Structural Checks You Must Not Skip",
+        before:
+          "Every extra floor loads the columns, beams, and foundation, and changes how the building responds to earthquakes and wind. The five core checks are explained in our ",
+        link: "article on structural checks before adding a floor",
+        after:
+          ". An audit result does not always mean the plan is cancelled, since the answer can be strengthening or adjusting the plan.",
+        points: [
+          "Foundation and soil bearing",
+          "Capacity of existing columns, beams, and slabs",
+          "Condition of the existing structure",
+          "Seismic and wind resistance once the building is taller",
+          "Documents, permits, and zoning conformity",
+        ],
+        image: "/images/tambah-lantai.webp",
+        alt: "Structural checks before adding a floor",
+        href: "/en/articles/structural-assessment-for-adding-floor/",
+        minutes: 8,
+        cta: "Read the Full Article",
+      },
+    ],
     faq: {
       heading: "Frequently Asked Questions About Structural Audits",
       subtitle: "Questions frequently asked by our clients.",

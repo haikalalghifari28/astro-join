@@ -1,8 +1,8 @@
 ---
 title: "Testing Methods in Structural Audits: Non-Destructive vs Destructive"
 description: "Learn about the various testing methods used in building structural audits, from hammer tests and UPV to core drilling, including their advantages and when each method is applied."
-category: "Structure"
-categorySlug: "structure"
+category: "Structural Audit"
+categorySlug: "structural-audit"
 coverImage: "/images/5.webp"
 coverAlt: "Structural Audit Testing Methods"
 publishDate: "2026-09-24"

@@ -1,8 +1,8 @@
 ---
 title: "Material Failure Analysis: Industrial Machine Testing Using Dye Penetrant Test"
 description: "Learn how Dye Penetrant Test detects micro-cracks in industrial machine components. Complete with case studies and integration with Magnetic Particle Inspection for accurate results."
-category: "Structural Testing"
-categorySlug: "structural-testing"
+category: "Structural Audit"
+categorySlug: "structural-audit"
 coverImage: "/images/2.webp"
 coverAlt: "Dye Penetrant Test for Material Failure Analysis"
 publishDate: "2026-07-30"
