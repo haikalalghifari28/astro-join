@@ -217,15 +217,16 @@ export const auditStruktur = {
     },
     relatedProjects: {
       eyebrow: "Portofolio",
-      heading: "Proyek Audit Struktur yang Telah Kami Kerjakan",
+      heading:
+        "Proyek Audit Struktur yang Telah Kami Kerjakan di Berbagai Kota",
       subtitle:
         "Beberapa contoh nyata penerapan audit struktur pada berbagai jenis bangunan dan infrastruktur.",
       items: [
         {
-          title: "Audit Retaining Wall, Jakarta",
+          title: "Kantor Bupati Muara Enim, Sumatera Selatan",
           description:
-            "Pengujian UPV untuk mendeteksi retak pada dinding penahan tanah.",
-          href: "/proyek/audit-retaining-wall-jakarta/",
+            "Pengecekan struktur berkala. Item pengujian menggunakan UPV Test, Hammer Test, Covermeter Test, Levelling & Verticality Tes.",
+          href: "/proyek/audit-kantor-bupati-muara-enim/",
         },
         {
           title: "Audit Dermaga, Kendal",
@@ -248,6 +249,28 @@ export const auditStruktur = {
     readLabel: "menit baca",
     items: [
       {
+        eyebrow: "Panduan Audit Struktur",
+        title:
+          "Audit Struktur Bangunan: Panduan Lengkap, Metode, dan Prosesnya",
+        before:
+          "Bingung harus mulai dari mana? Panduan ini merangkum semua yang perlu Anda ketahui sebelum melakukan audit. Baca ",
+        link: "panduan lengkap audit struktur bangunan",
+        after:
+          " untuk memahami tujuan, kapan audit diperlukan, metode pengujian, tahapan proses, standar, dokumen, hingga faktor biaya.",
+        points: [
+          "Tujuan audit dan kapan bangunan perlu diaudit",
+          "Metode pengujian: hammer test, UPV, covermeter, GPR, dan core drill",
+          "8 tahapan audit, dari data awal hingga laporan akhir",
+          "Standar dan dasar hukum: SNI, PP 16/2021, dan Permen PUPR 27/2018",
+          "Dokumen yang perlu disiapkan dan hasil yang Anda terima",
+        ],
+        image: "/images/6.webp",
+        alt: "Panduan lengkap audit struktur bangunan",
+        href: "/artikel/kapan-dan-mengapa-gedung-anda-wajib-diaudit/",
+        minutes: 12,
+        cta: "Baca Panduan Lengkap",
+      },
+      {
         eyebrow: "Biaya & Perhitungan",
         title: "Berapa Biaya Hitung Struktur untuk Pabrik dan Gudang?",
         before:
@@ -266,26 +289,6 @@ export const auditStruktur = {
         alt: "Jasa hitung struktur untuk pabrik dan gudang",
         href: "/artikel/biaya-jasa-hitung-struktur-pabrik-gudang/",
         minutes: 6,
-        cta: "Baca Artikel Lengkap",
-      },
-      {
-        eyebrow: "Pabrik & Gudang",
-        title: "7 Hal yang Wajib Dicek Sebelum Pabrik atau Gudang Beroperasi",
-        before:
-          "Pabrik dan gudang menanggung beban terpusat, dinamis, dan berulang dari rak, forklift, mesin, hingga crane. Ringkasan 7 pengecekan intinya ada di bawah, dan penjelasan lengkapnya ada di ",
-        link: "panduan audit struktur pabrik dan gudang",
-        after: ".",
-        points: [
-          "Beban operasional dan beban desain",
-          "Fondasi dan lantai kerja",
-          "Kolom, balok, dan pelat beton",
-          "Rangka baja dan sambungan",
-          "Dokumen, gambar terbangun, dan legalitas",
-        ],
-        image: "/images/tower.webp",
-        alt: "Audit struktur pabrik dan gudang",
-        href: "/artikel/audit-struktur-pabrik-dan-gudang/",
-        minutes: 8,
         cta: "Baca Artikel Lengkap",
       },
       {
@@ -576,15 +579,15 @@ export const auditStruktur = {
     },
     relatedProjects: {
       eyebrow: "Portfolio",
-      heading: "Structural Audit Projects We've Completed",
+      heading: "Structural Audit Projects We've Completed in Various Cities",
       subtitle:
         "Real examples of structural audits applied to various building types and infrastructure.",
       items: [
         {
-          title: "Retaining Wall Audit, Jakarta",
+          title: "Office of the Regent of Muara Enim, South Sumatra",
           description:
-            "UPV testing to detect cracks in the retaining wall structure.",
-          href: "/proyek/audit-retaining-wall-jakarta/",
+            "Periodic structural inspection. Testing procedures include the UPV test, hammer test, covermeter test, and leveling & verticality tests.",
+          href: "/proyek/audit-kantor-bupati-muara-enim/",
         },
         {
           title: "Dermaga (Jetty) Audit, Kendal",
@@ -607,6 +610,28 @@ export const auditStruktur = {
     readLabel: "min read",
     items: [
       {
+        eyebrow: "Structural Audit Guide",
+        title:
+          "Building Structural Audit: Complete Guide, Methods, and Process",
+        before:
+          "Not sure where to start? This guide brings together everything you need to know before carrying out an audit. Read our ",
+        link: "complete guide to building structural audits",
+        after:
+          " to understand the purpose, when an audit is needed, testing methods, the process, standards, documents, and cost factors.",
+        points: [
+          "The purpose of an audit and when a building needs one",
+          "Testing methods: hammer test, UPV, covermeter, GPR, and core drill",
+          "8 audit stages, from initial data to the final report",
+          "Standards and legal basis: SNI, PP 16/2021, and Permen PUPR 27/2018",
+          "Documents to prepare and the results you receive",
+        ],
+        image: "/images/6.webp",
+        alt: "Complete guide to building structural audits",
+        href: "/en/articles/when-and-why-your-building-must-be-audited/",
+        minutes: 12,
+        cta: "Read the Complete Guide",
+      },
+      {
         eyebrow: "Cost & Calculation",
         title:
           "How Much Does Structural Calculation Cost for Factories and Warehouses?",
@@ -626,27 +651,6 @@ export const auditStruktur = {
         alt: "Structural calculation services for factories and warehouses",
         href: "/en/articles/structural-calculation-cost-factory-warehouse/",
         minutes: 6,
-        cta: "Read the Full Article",
-      },
-      {
-        eyebrow: "Factories & Warehouses",
-        title:
-          "7 Things to Check Before a Factory or Warehouse Starts Operating",
-        before:
-          "Factories and warehouses carry concentrated, dynamic, and repeated loads from racking, forklifts, machinery, and cranes. The 7 core checks are summarized below, and the full explanation is in our ",
-        link: "structural audit guide for factories and warehouses",
-        after: ".",
-        points: [
-          "Operating loads and design loads",
-          "Foundation and working floor",
-          "Concrete columns, beams, and slabs",
-          "Steel frames and connections",
-          "Documents, as built drawings, and legality",
-        ],
-        image: "/images/tower.webp",
-        alt: "Structural audit for factories and warehouses",
-        href: "/en/articles/structural-audit-of-factories-and-warehouse/",
-        minutes: 8,
         cta: "Read the Full Article",
       },
       {

@@ -134,14 +134,14 @@ export const home = {
         "Pengalaman kami mencakup berbagai proyek konstruksi, investigasi teknis, dan konsultasi yang telah membantu banyak perusahaan dan instansi di Indonesia.",
       projects: [
         {
-          title: "Retaining Wall Jakarta",
+          title: "Tower Pertamina",
           description:
-            "Terdapat retakan pada struktur Retaining Wall. PT JTI melakukan pengujian UPV Crack untuk mengetahui kedalaman retak pada struktur beton tersebut.",
+            "Assessment Testing dan Analisis Struktur pada salah satu tower pertamina di surabaya dengan melakukan pemeriksaan teknis untuk menilai kekuatan, kondisi, dan kelayakan struktur tower.",
         },
         {
-          title: "Bangunan MTS",
+          title: "Oasis Sudirman Two",
           description:
-            "Bangunan sudah berumur, dan ingin menambah lantai. PT JTI melakukan Pengujian UPV (Ultrasonic Pulse Velocity) menggunakan metode Non-Destructive Testing (NDT) yang digunakan untuk mengevaluasi mutu dan integritas beton",
+            "PT JTI melakukan pengujian UPE (Ultrasonic Pulse Echo) menggunakan metode Non-Destructive Testing (NDT) untuk mengevaluasi kualitas dan integritas beton serta mendeteksi adanya void atau honeycomb di dalam beton.",
         },
         {
           title: "Dermaga Kendal, Jawa Tengah",
@@ -352,14 +352,14 @@ export const home = {
         "Our experience covers various construction projects, technical investigations, and consulting that have helped many companies and institutions in Indonesia.",
       projects: [
         {
-          title: "Retaining Wall Jakarta",
+          title: "Pertamina Towers",
           description:
-            "Cracks were found in the Retaining Wall structure. PT JTI performed UPV Crack testing to determine the depth of the crack in the concrete structure.",
+            "Structural assessment and analysis of one of Pertamina towers in Surabaya, involving a technical inspection to evaluate the tower’s structural strength, condition, and suitability.",
         },
         {
-          title: "MTS Building",
+          title: "Oasis Sudirman Two",
           description:
-            "The building is aging and needs an additional floor. PT JTI performed UPV (Ultrasonic Pulse Velocity) testing using the Non-Destructive Testing (NDT) method to evaluate the quality and integrity of the concrete.",
+            "Ultrasonic Pulse Echo (UPE) testing is conducted to detect the presence of voids or honeycombing within concrete. PT JTI performs UPE testing using a Non-Destructive Testing (NDT) method to evaluate the quality and integrity of the concrete.",
         },
         {
           title: "Kendal Pier, Central Java",

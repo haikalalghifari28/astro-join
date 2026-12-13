@@ -48,6 +48,13 @@ const auditConditions = conditions.map((item, index) => ({
   title: item.title,
   description: item.description,
 }));
+
+const localizedArticlePath = {
+  en: 'articles/building-structural-audit-guide',
+  id: 'artikel/audit-struktur-bangunan',
+}[lang];
+
+const articleHref = getRelativeLocaleUrl(lang, localizedArticlePath);
 ---
 
 <section class="bg-slate-50 py-10 md:py-24">
@@ -115,7 +122,7 @@ const auditConditions = conditions.map((item, index) => ({
         </p>
 
         <a 
-          href={getRelativeLocaleUrl(lang, getLocalizedPath(lang, 'articles'))}
+          href={articleHref}
           class="mt-8 inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 font-semibold text-orange-600 transition hover:scale-105"
         >
           {ctaButtonLabel}
